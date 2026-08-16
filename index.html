@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>MV Games Hub</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            min-height: 100vh;
+            font-family: Arial, Helvetica, sans-serif;
+            background: linear-gradient(135deg, #050505, #151515, #050505);
+            color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 25px;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1000px;
+            text-align: center;
+        }
+
+        .logo {
+            font-size: 70px;
+            margin-bottom: 10px;
+        }
+
+        h1 {
+            font-size: 48px;
+            margin-bottom: 10px;
+            letter-spacing: 2px;
+        }
+
+        .subtitle {
+            color: #bbbbbb;
+            font-size: 18px;
+            margin-bottom: 40px;
+        }
+
+        .games {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 25px;
+        }
+
+        .game-card {
+            background: linear-gradient(145deg, #222222, #111111);
+            border: 2px solid #333333;
+            border-radius: 25px;
+            padding: 35px 25px;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.5);
+            transition: transform 0.2s, border-color 0.2s;
+        }
+
+        .game-card:hover {
+            transform: translateY(-8px);
+            border-color: white;
+        }
+
+        .game-icon {
+            font-size: 75px;
+            margin-bottom: 15px;
+        }
+
+        .game-card h2 {
+            font-size: 28px;
+            margin-bottom: 10px;
+        }
+
+        .game-card p {
+            color: #aaaaaa;
+            min-height: 45px;
+            margin-bottom: 25px;
+            line-height: 1.5;
+        }
+
+        .play-button {
+            display: inline-block;
+            text-decoration: none;
+            color: white;
+            background: linear-gradient(135deg, #ff7a00, #ff3d00);
+            padding: 15px 35px;
+            border-radius: 50px;
+            font-size: 18px;
+            font-weight: bold;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+
+        .play-button:hover {
+            transform: scale(1.06);
+            box-shadow: 0 8px 25px rgba(255, 80, 0, 0.4);
+        }
+
+        .football-button {
+            background: linear-gradient(135deg, #1687ff, #0047ab);
+        }
+
+        .football-button:hover {
+            box-shadow: 0 8px 25px rgba(0, 100, 255, 0.4);
+        }
+
+        footer {
+            margin-top: 45px;
+            color: #777777;
+            font-size: 14px;
+        }
+
+        @media (max-width: 700px) {
+            .games {
+                grid-template-columns: 1fr;
+            }
+
+            h1 {
+                font-size: 38px;
+            }
+
+            .logo {
+                font-size: 55px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="logo">🎮</div>
+
+        <h1>MV GAMES</h1>
+
+        <p class="subtitle">
+            Welcome to the official MV Games Hub
+        </p>
+
+        <div class="games">
+
+            <!-- BASKETBALL -->
+            <div class="game-card">
+
+                <div class="game-icon">🏀</div>
+
+                <h2>MV Basketball Deluxe</h2>
+
+                <p>
+                    Step onto the court and show your basketball skills!
+                </p>
+
+                <a
+                    class="play-button"
+                    href="https://mantravakil7909-prog.github.io/MV-Basketball-Delux/"
+                >
+                    PLAY BASKETBALL 🏀
+                </a>
+
+            </div>
+
+
+            <!-- FOOTBALL -->
+            <div class="game-card">
+
+                <div class="game-icon">⚽</div>
+
+                <h2>MV Football 3D</h2>
+
+                <p>
+                    Take the penalty and become the champion!
+                </p>
+
+                <a
+                    class="play-button football-button"
+                    href="https://mantravakil7909-prog.github.io/MV-Football-3D/"
+                >
+                    PLAY FOOTBALL ⚽
+                </a>
+
+            </div>
+
+        </div>
+
+        <footer>
+            © 2026 MV Games • Play. Compete. Win.
+        </footer>
+
+    </div>
+
+</body>
+</html>
